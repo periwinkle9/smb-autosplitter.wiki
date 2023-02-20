@@ -18,12 +18,17 @@ Win32 binaries for the following versions are supported:
 * [2.6.2](https://sourceforge.net/projects/fceultra/files/Binaries/2.6.2/fceux-2.6.2-win32.zip/download)
 * [2.6.3](https://sourceforge.net/projects/fceultra/files/Binaries/2.6.3/fceux-2.6.3-win32.zip/download)
 * [2.6.4](https://sourceforge.net/projects/fceultra/files/Binaries/2.6.4/fceux-2.6.4-win32.zip/download)
+* [2.6.5](https://github.com/TASEmulators/fceux/releases/download/v2.6.5/fceux-2.6.5-win32.zip)
+
+Win64 binaries for the following versions are supported:
+* [2.6.5](https://github.com/TASEmulators/fceux/releases/download/v2.6.5/fceux-2.6.5-win64.zip)
 
 Qt/SDL binaries for the following versions are supported:
 * [2.6.1](https://sourceforge.net/projects/fceultra/files/Binaries/2.6.1/qfceux-2.6.1-win64.zip/download)
 * [2.6.2](https://sourceforge.net/projects/fceultra/files/Binaries/2.6.2/qfceux-2.6.2-win64.zip/download)
 * [2.6.3](https://sourceforge.net/projects/fceultra/files/Binaries/2.6.3/qfceux-2.6.3-win64.zip/download)
 * [2.6.4](https://sourceforge.net/projects/fceultra/files/Binaries/2.6.4/qfceux-2.6.4-win64.zip/download)
+* [2.6.5](https://github.com/TASEmulators/fceux/releases/download/v2.6.5/fceux-2.6.5-win64-QtSDL.zip)
 
 ## [Mesen](https://github.com/threecreepio/mesenrta)
 Only threecreepio's RTA fork is supported. Note that this is also the only fork of Mesen that is allowed for speedrunning.
