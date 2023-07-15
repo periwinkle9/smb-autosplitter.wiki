@@ -1,9 +1,7 @@
 ## The timer is not starting or splitting at all
 Check that you are using a [[supported emulator version|Supported Emulators]]. For FCEUX, this means downloading one of the release builds (one of the first few links on the download page), not an interim build (the "Windows 32-bit/64-bit" download links).
 
-Also check that the file path to the emulator does not contain any non-UTF-8 characters (such as Chinese characters). This is a LiveSplit bug and will hopefully be fixed in a future update.
-
-If none of the above resolved your issue, please perform the following troubleshooting steps:
+If that doesn't resolve your issue, please perform the following troubleshooting steps:
 1. Download and run [DebugView](https://learn.microsoft.com/en-us/sysinternals/downloads/debugview).
 2. With LiveSplit open and the autosplitter activated, close the emulator completely (if it is open) and then open the emulator. (Loading the game ROM is not necessary at this step.)
 3. Note any relevant messages that pop up in DebugView and make an issue detailing what you see. (You can ignore any messages that say "The handle is invalid" or anything along those lines.)
