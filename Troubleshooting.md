@@ -1,5 +1,5 @@
 ## The timer is not starting or splitting at all
-Check that you are using a [[supported emulator version|Supported Emulators]]. For FCEUX, this means downloading one of the release builds (one of the first few links on the download page), not an interim build (the "Windows 32-bit/64-bit" download links).
+Check that you are using a [[supported emulator version|Supported Emulators]] and that you have not renamed the emulator's executable file from the default name (`nestopia.exe` or `Mesen.exe`).
 
 If that doesn't resolve your issue, please perform the following troubleshooting steps:
 1. Download and run [DebugView](https://learn.microsoft.com/en-us/sysinternals/downloads/debugview).
