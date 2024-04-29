@@ -16,3 +16,4 @@ Only threecreepio's RTA fork is supported. Note that this is also the only fork 
 * [0.0.4](https://github.com/threecreepio/mesenrta/releases/tag/0.0.4)
 * [0.0.5](https://github.com/threecreepio/mesenrta/releases/tag/0.0.5)
 * [0.0.6](https://github.com/threecreepio/mesenrta/releases/tag/0.0.6)
+* [0.0.7](https://github.com/threecreepio/mesenrta/releases/tag/0.0.7)
