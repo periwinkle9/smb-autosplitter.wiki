@@ -16,6 +16,7 @@ Any versions of these emulators not listed will probably not work.
 ## [NestopiaRTA](https://github.com/108Pi/nestopiaRTA)
 * [1.53.11](https://github.com/108Pi/nestopiaRTA/releases/download/1.53.11/nestopiaRTA_1.53.11-win32.zip)
 * [1.53.12](https://github.com/108Pi/nestopiaRTA/releases/download/1.53.12/nestopia_1.53.12-win32.zip)
+* [1.53.13](https://github.com/108Pi/nestopiaRTA/releases/download/1.53.13/nestopia_1.53.13-win32.zip)
 
 ## [Mesen](https://github.com/threecreepio/mesenrta)
 Only threecreepio's RTA fork is supported. Note that this is also the only fork of Mesen that is allowed for speedrunning.
