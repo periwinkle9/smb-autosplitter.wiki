@@ -12,6 +12,7 @@ Any versions of these emulators not listed will probably not work.
 * [1.52.1](https://github.com/0ldsk00l/nestopia/releases/download/1.52.1/nestopia_1.52.1-win32.zip)
 * [1.53.0](https://github.com/0ldsk00l/nestopia/releases/download/1.53.0/nestopia_1.53.0-win32.zip)
 * [1.53.1](https://github.com/0ldsk00l/nestopia/releases/download/1.53.1/nestopia_1.53.1-win32.zip)
+* [1.53.2](https://github.com/0ldsk00l/nestopia/releases/download/1.53.2/nestopia_1.53.2-win32.zip)
 
 ## [NestopiaRTA](https://github.com/108Pi/nestopiaRTA)
 * [1.53.11](https://github.com/108Pi/nestopiaRTA/releases/download/1.53.11/nestopiaRTA_1.53.11-win32.zip)
