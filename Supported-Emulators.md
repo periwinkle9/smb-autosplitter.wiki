@@ -19,6 +19,7 @@ Any versions of these emulators not listed will probably not work.
 * [1.53.12](https://github.com/108Pi/nestopiaRTA/releases/download/1.53.12/nestopia_1.53.12-win32.zip)
 * [1.53.13](https://github.com/108Pi/nestopiaRTA/releases/download/1.53.13/nestopia_1.53.13-win32.zip)
 * [1.53.14](https://github.com/108Pi/nestopiaRTA/releases/download/1.53.14/nestopia_1.53.14-win32.zip)
+* [1.53.15](https://github.com/108Pi/nestopiaRTA/releases/download/1.53.15/nestopia_1.53.15-win32.zip)
 
 ## [MesenRTA](https://github.com/threecreepio/mesenrta) (threecreepio)
 Note that the regular version of Mesen is not allowed for speedrunning, and therefore is not supported by the autosplitter.
