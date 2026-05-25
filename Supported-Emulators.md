@@ -30,3 +30,4 @@ Note that the regular version of Mesen is not allowed for speedrunning, and ther
 
 ## [Mesen2RTA](https://github.com/108Pi/Mesen2RTA) (108Pi)
 * [0.0.4](https://github.com/108Pi/Mesen2RTA/releases/download/0.0.4/Mesen2-win.zip)
+* [0.0.5](
