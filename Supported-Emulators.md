@@ -3,7 +3,7 @@ Any versions of these emulators not listed will probably not work.
 
 **Note: As of 2023-09-17, FCEUX is [no longer allowed](https://www.speedrun.com/smb1/news/vxpr9e3p) to be used for submissions to the speedrun.com leaderboard, and therefore support for it has been removed from the autosplitter.** If you need FCEUX autosplitting for personal purposes, you can download the last version that supported it [here](https://raw.githubusercontent.com/periwinkle9/smb-autosplitter/v1.8/SuperMarioBros.asl).
 
-## [Nestopia](http://nestopia.sourceforge.net/)/[Nestopia UE](http://0ldsk00l.ca/nestopia/)
+## [Nestopia](http://nestopia.sourceforge.net/)/[Nestopia UE](http://0ldsk00l.ca/nestopia/)/[Nestopia JG](https://gitlab.com/jgemu/nestopia)
 * [1.40](http://prdownloads.sourceforge.net/nestopia/Nestopia140bin.zip?download)
 * [1.50](https://sourceforge.net/projects/nestopiaue/files/1.50/nestopia_1.50-win32.zip/download)
 * [1.51.0](https://sourceforge.net/projects/nestopiaue/files/1.51/nestopia_1.51.0-win32.zip/download)
@@ -13,6 +13,8 @@ Any versions of these emulators not listed will probably not work.
 * [1.53.0](https://github.com/0ldsk00l/nestopia/releases/download/1.53.0/nestopia_1.53.0-win32.zip)
 * [1.53.1](https://github.com/0ldsk00l/nestopia/releases/download/1.53.1/nestopia_1.53.1-win32.zip)
 * [1.53.2](https://github.com/0ldsk00l/nestopia/releases/download/1.53.2/nestopia_1.53.2-win32.zip)
+* [1.99.0](https://github.com/0ldsk00l/nestopia/releases/download/1.99.0/nestopia_1.99.0-win32.zip)
+* [2.0.0 (JG)](https://github.com/jgemu/jgbuilds/releases/download/nestopia-2.0.0/nestopia-2.0.0-windows-x86_64.zip)
 
 ## [NestopiaRTA](https://github.com/108Pi/nestopiaRTA) (108Pi)
 * [1.53.11](https://github.com/108Pi/nestopiaRTA/releases/download/1.53.11/nestopiaRTA_1.53.11-win32.zip)
